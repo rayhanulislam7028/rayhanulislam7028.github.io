@@ -183,6 +183,21 @@
   .yt-band .btn{position:relative;z-index:1}
   @media (max-width:640px){ .yt-band{padding:30px 22px} }
 
+
+  .game-band{margin-top:58px;border-radius:24px;overflow:hidden;position:relative;background:linear-gradient(120deg,#0b2e35,#0f766e 70%);color:#eefaf7;padding:40px 36px;box-shadow:var(--shadow)}
+  .game-band h2{margin:0 0 8px;font-size:clamp(26px,4vw,34px)}
+  .game-band p{margin:0 0 22px;color:#cdeee7;max-width:38em}
+  .video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:820px){.video-grid{grid-template-columns:1fr}.game-band{padding:30px 22px}}
+  .video-card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(22,35,58,.05)}
+  .video-card iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#000}
+  .video-card div{padding:16px 18px}.video-card h3{margin:0 0 4px;font-size:19px}.video-card p{margin:0;color:var(--muted);font-size:15px}
+  .contact-band{margin-top:58px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:var(--shadow);text-align:center}
+  .contact-band h2{margin:0 0 8px;font-size:clamp(26px,4vw,34px)}
+  .contact-band p{margin:0 auto 22px;color:var(--muted);max-width:36em}
+  .btn-wa{background:#1faa55;color:#fff;box-shadow:0 10px 24px rgba(31,170,85,.28)}
+  .btn-cv{background:var(--navy2);color:#f3e5c3;border:1.5px solid var(--gold)}
+
   footer{
     margin-top:64px;border-top:1px solid var(--line);padding:30px 0 44px;
     color:var(--muted);font-size:15px;text-align:center;
@@ -314,6 +329,39 @@
       </div>
     </div>
   </section>
+
+
+  <div class="game-band reveal" id="game">
+    <h2 data-en="🎮 Rayhan Speed Run" data-bn="🎮 Rayhan Speed Run">🎮 Rayhan Speed Run</h2>
+    <p data-en="My own car racing game — race on a rain-soaked mountain road, beat 7 cars and escape the police. Made by MD Rayhan Ul Islam, playable free in your browser."
+       data-bn="আমার নিজের গাড়ির রেসিং গেম — বৃষ্টিভেজা পাহাড়ি রাস্তায় ৭টা গাড়িকে হারাও, পুলিশের হাত থেকে বাঁচো। বানিয়েছেন MD Rayhan Ul Islam, ব্রাউজারেই ফ্রি খেলা যায়।">My own car racing game — race on a rain-soaked mountain road, beat 7 cars and escape the police. Made by MD Rayhan Ul Islam, playable free in your browser.</p>
+    <a class="btn btn-game" href="game.html"><span data-en="▶ Play now — free" data-bn="▶ এখনই খেলুন — ফ্রি">▶ Play now — free</span></a>
+  </div>
+
+  <section id="videos" class="reveal">
+    <div class="sec-head"><h2 data-en="My Videos" data-bn="আমার ভিডিও">My Videos</h2><div class="rule"></div></div>
+    <div class="video-grid">
+      <div class="video-card">
+        <iframe src="https://www.youtube-nocookie.com/embed/hPRDSGrtEsU" title="Sheru Bhai Episode 1" loading="lazy" allowfullscreen></iframe>
+        <div><h3>Sheru Bhai — Episode 1</h3><p data-en="Poor Boy Sheru's Dream — my emotional story series." data-bn="গরিব ছেলে শেরুর স্বপ্ন — আমার আবেগের গল্পের সিরিজ।">Poor Boy Sheru's Dream — my emotional story series.</p></div>
+      </div>
+      <div class="video-card">
+        <iframe src="https://www.youtube-nocookie.com/embed/tsYR5PtGU20" title="Sheru Bhai Episode 2" loading="lazy" allowfullscreen></iframe>
+        <div><h3>Sheru Bhai — Episode 2</h3><p data-en="He Left Home With Nothing — Mother's Blessing." data-bn="খালি হাতে বাড়ি ছাড়লো — মায়ের দোয়া।">He Left Home With Nothing — Mother's Blessing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact-band reveal" id="contact">
+    <h2 data-en="Work With Me" data-bn="আমার সঙ্গে কাজ করুন">Work With Me</h2>
+    <p data-en="Accounts, sales, inventory, Excel and data entry — based in Al Ahsa, Saudi Arabia, with a transferable Iqama and available for immediate joining."
+       data-bn="অ্যাকাউন্টস, সেলস, ইনভেন্টরি, Excel আর ডাটা এন্ট্রি — সৌদি আরবের আল আহসায় আছি, ট্রান্সফারেবল ইকামা আছে, এখনই যোগ দিতে পারবো।">Accounts, sales, inventory, Excel and data entry — based in Al Ahsa, Saudi Arabia, with a transferable Iqama and available for immediate joining.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn btn-cv" href="cv.pdf" download><span data-en="📄 Download my CV" data-bn="📄 আমার CV ডাউনলোড করুন">📄 Download my CV</span></a>
+      <a class="btn btn-wa" href="https://wa.me/966572445035" target="_blank" rel="noopener"><span data-en="💬 WhatsApp me" data-bn="💬 WhatsApp করুন">💬 WhatsApp me</span></a>
+      <a class="btn btn-ghost" href="mailto:rayhanul.islamctg@gmail.com"><span data-en="✉️ Email me" data-bn="✉️ ইমেইল করুন">✉️ Email me</span></a>
+    </div>
+  </div>
 
   <div class="yt-band reveal">
     <h2 data-en="Find Me on YouTube" data-bn="YouTube-এ আমাকে পাবেন">Find Me on YouTube</h2>
